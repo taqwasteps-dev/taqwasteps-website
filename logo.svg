@@ -1,0 +1,6 @@
+<!-- The TAQWASTEPS logo: the crescent of the app icon (ic_launcher_foreground.xml) in its dark circle (colours of logo_mark.xml).
+     Every page and the browser tab use this one file. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72">
+  <circle cx="54" cy="54" r="36" fill="#061E20"/>
+  <path fill="#F9F9F9" d="M57.653 32.062A22 22 0 1 0 73.233 67.676 19.5 19.5 0 1 1 57.653 32.062z"/>
+</svg>
